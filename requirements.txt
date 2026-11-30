@@ -1,0 +1,7 @@
+Flask
+pillow
+numpy
+tensorflow
+gradio
+
+
